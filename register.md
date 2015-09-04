@@ -1,3 +1,5 @@
+# Step 1: Register Your Account and App
+
 Follow these instructions to register yourself with FamilySearch as a partner developer, and to create your app in FamilySearch.
 
 ## Partner Registration
@@ -11,4 +13,6 @@ Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the Fa
  * If you do **not** know your project URI, you can use jsFiddle and use the following redirect URI:
 `http://localhost:5000/tutorial.js`
 
-**NOTE:** Be sure to **Save** after you Add the redirect URI.
+* **NOTE:** Be sure to **Save Changes** after your app key appears on the screen. Refresh your "My Apps" screen to display the app key if it has not yet appeared.
+
+## (Proceed to [Step 2](https://github.com/FamilySearch/gedcomx-php/wiki/Installation) of the tutorial.)
