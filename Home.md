@@ -1,4 +1,4 @@
-Welcome to the javascript-sdk-sample-app wiki!
+#Welcome to the javascript-sdk-sample-app wiki!
 
 Here we include a brief and simple tutorial that will help you start to use the FamilySearch JavaScript SDK.
 
