@@ -15,4 +15,7 @@ Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the Fa
 
 * **NOTE:** Be sure to **Save Changes** after your app key appears on the screen. Refresh your "My Apps" screen to display the app key if it has not yet appeared.
 
-## (Proceed to [Step 2](https://github.com/FamilySearch/gedcomx-php/wiki/Installation) of the tutorial.)
+* **NOTE:** Be sure to **Save Changes** after your app key appears on the screen. Refresh your "My Apps" screen to display the app key if it has not yet appeared.
+
+## (Proceed to [Step 2](https://github.com/FamilySearch/javascript-sdk-sample-app/wiki/installation) of the tutorial.)
+) of the tutorial.)
