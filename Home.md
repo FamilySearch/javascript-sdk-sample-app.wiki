@@ -1,5 +1,9 @@
 #Welcome to the javascript-sdk-sample-app wiki!
 
-Here we include a brief and simple tutorial that will help you start to use the FamilySearch JavaScript SDK.
+This wiki will help get you started with the FamilySearch API JavaScript SDK to develop FamilySearch certified apps.
 
-Try out the tutorial, or jump right into the sample app, or just start developing your own app.
+See the following topics in the menu to the right.
+
+* **Tutorial** gives you a simple look at how to authenticate with FamilySearch and read a person record from the Family Tree.
+* The **Sample App** is demonstration code that is structured a bit more like a standard app. You can run the sample app or go tothe sample app github project to see the code.
+* The **Documentation** includes a link to the JavaScript SDK documentation and another link to some FamilySearch developer guides.
